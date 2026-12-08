@@ -1,53 +1,39 @@
-# Hi, I'm Ajay Deshpande 👋
+Hi, I'm Ajay Deshpande 👋
 
-**Data Scientist | 4+ Years | Financial Services & Technology**
+Data Scientist | 4+ Years | Analytics, Experimentation & Causal Inference
 
-I build data systems that drive real decisions — from migration analytics at scale to forecasting models and streaming pipelines. I'm drawn to problems where messy, high-stakes data needs to become something a business can actually act on.
+I measure the impact of large changes, build the pipelines that monitor them, and turn messy, high-stakes data into decisions — from a multi-wave financial migration to forecasting models and LLM pipelines.
 
----
+🧠 What I Work On
+Causal Inference & Experimentation — Difference-in-Differences, A/B testing, uplift modeling, propensity methods, hypothesis testing, clustering-based control populations
+Forecasting — Prophet, SARIMA, LSTM and CNN models implemented in Apache Spark
+Product & Business Analytics — funnel and cohort analysis, customer lifetime value, retention modeling
+Data Engineering — Airflow-orchestrated pipelines, Snowflake, Kafka + Spark Structured Streaming, GCP, AWS
+ML & MLOps — churn modeling on Databricks with MLflow, SHAP explainability and drift detection
+LLMs & GenAI — RAG pipelines (query transformation, routing, re-ranking), QLoRA/PEFT fine-tuning, AI-assisted engineering with Claude Code
+🔖 Featured Projects
+Project	What It Does	Stack
+Applied Causal Inference	Eight-phase series: A/B testing, DiD, PSM, IPW/AIPW, synthetic control, regression discontinuity and double ML, with a DoWhy + EconML capstone on 401(k) data	Python, DoWhy, EconML, statsmodels
+Uplift Modeling	S-, T- and X-learners on the Hillstrom email experiment; T-learner had the best AUUC, with ~5.4x the estimated incremental spend of random targeting	Python, EconML, XGBoost, Databricks, MLflow
+Churn Ops	End-to-end churn MLOps: Delta Lake, MLflow, SHAP explainability, PSI/KS drift detection with automated retraining, daily batch scoring	Databricks, Delta Lake, MLflow, LightGBM
+Scalable Time Series Forecasting	Multi-model forecasting (Prophet, SARIMA, LSTM, CNN) implemented in Apache Spark	PySpark, Prophet, TensorFlow, statsmodels
+LLM RAG Sandbox	Full RAG pipeline: indexing, query transformation, semantic routing, re-ranking and fine-tuning	LangChain, FAISS, HuggingFace, PEFT, MLflow
+Fine-tune LLMs with QLoRA & PEFT	Parameter-efficient LLM fine-tuning with 4-bit quantization; experiments tracked in MLflow	QLoRA, PEFT, BitsandBytes, HuggingFace, MLflow
 
-## 🧠 What I Work On
+More: Customer Lifetime Value · A/B Testing — Cookie Cats · Orchestrated Streaming Pipeline
 
-- **Statistical Modeling & Causal Inference** — Difference-in-Differences, hypothesis testing, cohort analysis, clustering-based population design
-- **Forecasting** — Time series modeling with Prophet, LSTM, CNN, SARIMA, XGBoost, LightGBM at scale using Apache Spark
-- **Product & Business Analytics** — A/B experimentation, customer lifetime value, funnel analysis, retention modeling
-- **Data Engineering** — Airflow-orchestrated pipelines, Kafka + Spark Structured Streaming, Snowflake, GCP, AWS
-- **ML Applications** — Credit loss modeling (PD/EAD/LGD), recommendation systems, NLP pipelines
-- **LLMs & GenAI** — RAG pipelines (indexing, query transformation, routing, re-ranking), LLM fine-tuning with QLoRA/PEFT, MLflow experiment tracking
+🛠 Tech Stack
 
----
+Languages: Python (pandas, NumPy, scikit-learn, statsmodels), SQL, PySpark (basic)
+Causal & ML: DoWhy, EconML, XGBoost, LightGBM, SHAP, MLflow, Prophet, TensorFlow
+GenAI: RAG (LangChain, FAISS), QLoRA/PEFT, Hugging Face, Claude Code
+Data & Cloud: Snowflake, Databricks, Airflow, Docker, Kafka and Spark (projects), AWS (Lambda, S3), GCP (BigQuery, Cloud Run, Cloud Functions)
+Visualization: Tableau, Matplotlib, Seaborn
 
-## 🔖 Featured Projects
+💼 Experience Highlights
+EXL Services (client: Discover, now Capital One) — DiD pipelines and OPTICS-based control populations for a multi-wave migration (55M+ accounts, $1.5T+ in balances), monitoring dashboards, and Claude Code–assisted re-implementation of analytics across systems.
+Turing.com — Funnel analysis across 8+ onboarding stages (10K+ monthly developers); compared assessment variants on pass rate, ML match score and recruiter profile views.
+Pecten Labs — NLP pipeline for financial news; decision-tree asset classification system for HSBC that saved $8.4M annually.
+📫 Connect
 
-| Project | What It Does | Stack |
-|---|---|---|
-| [LLM RAG Sandbox](https://github.com/Ajay-Deshpande/LLM-RAG-sandbox) | Full RAG pipeline: indexing, query transformation, semantic routing, re-ranking, and fine-tuning | LangChain, FAISS, HuggingFace, PEFT, MLflow |
-| [Fine-tune LLMs with QLoRA & PEFT](https://github.com/Ajay-Deshpande/Fine-tune-LLMs-with-PEFT-QLoRA-MLlflow) | Parameter-efficient LLM fine-tuning with 4-bit quantization; tracks experiments via MLflow | QLoRA, PEFT, BitsandBytes, HuggingFace, MLflow |
-| [Scalable Time Series Forecasting](https://github.com/Ajay-Deshpande/Scalable-Time-Series-Forecasting) | Multi-model forecasting (Prophet, LSTM, CNN, SARIMA) implemented in Apache Spark | PySpark, Prophet, TensorFlow, statsmodels |
-| [A/B Testing — Cookie Cats](https://github.com/Ajay-Deshpande/A-B-testing) | End-to-end experiment analysis with normality testing, Mann-Whitney U, retention impact | Python, scipy, pandas |
-| [Customer Lifetime Value](https://github.com/Ajay-Deshpande/Customer-Lifetime-Value) | Probabilistic CLV prediction using BG/NBD + Gamma-Gamma models with customer segmentation | Python, lifetimes, seaborn |
-| [Orchestrated Streaming Pipeline](https://github.com/Ajay-Deshpande/Orchestrated-Scalable-Streaming-Pipeline) | Real-time Kafka → Spark Structured Streaming → Cassandra pipeline, orchestrated with Airflow | Docker, Kafka, Spark, Airflow, Cassandra |
-
----
-
-## 🛠 Tech Stack
-
-**Languages:** Python (Pandas, NumPy, scikit-learn, statsmodels), SQL, Scala  
-**ML & GenAI:** Forecasting, Causal Inference, Hypothesis Testing, Clustering, NLP, RAG, QLoRA/PEFT, LLM Fine-tuning  
-**Cloud & Engineering:** Snowflake, AWS (Lambda, S3), GCP (Cloud Run, Cloud Functions), Airflow, Docker, Kafka, Spark  
-**Visualization:** Tableau, Matplotlib, Seaborn  
-
----
-
-## 💼 Experience Highlights
-
-- **EXL Services (Capital One)** — Analytics for a multi-wave migration of 55M+ accounts and $1.5T+ in balances. Built scalable DiD pipelines, OPTICS-based control populations, and real-time classification monitoring dashboards.
-- **Turing.com** — Identified funnel drop-offs across 10K+ monthly developer onboardings; designed and analyzed MCQ experiments influencing ranking model inputs.
-- **Pecten Labs** — End-to-end NLP pipeline for financial news; built an asset classification system that delivered $8.4M in annual cost savings for HSBC.
-
----
-
-## 📫 Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-deshpande--ajay-blue?style=flat&logo=linkedin)](https://linkedin.com/in/deshpande-ajay)
-[![Email](https://img.shields.io/badge/Email-deshpande.ajay.us%40gmail.com-red?style=flat&logo=gmail)](mailto:deshpande.ajay.us@gmail.com)
+LinkedIn Email
