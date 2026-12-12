@@ -22,7 +22,7 @@ I measure the impact of large changes, build the pipelines that monitor them, an
 | Project | What It Does | Stack |
 |---|---|---|
 | [Applied Causal Inference](https://github.com/Ajay-Deshpande/applied-causal-inference) | Eight-phase series: A/B testing, DiD, PSM, IPW/AIPW, synthetic control, regression discontinuity and double ML, with a DoWhy + EconML capstone on 401(k) data | Python, DoWhy, EconML, statsmodels |
-| [Uplift Modeling](https://github.com/Ajay-Deshpande/UPLIFT-REPO-NAME) | S-, T- and X-learners on the Hillstrom email experiment; T-learner had the best AUUC, with ~5.4x the estimated incremental spend of random targeting | Python, EconML, XGBoost, Databricks, MLflow |
+| [Uplift Modeling](https://github.com/Ajay-Deshpande/uplift-marketing-causal-ml) | S-, T- and X-learners on the Hillstrom email experiment; T-learner had the best AUUC, with ~5.4x the estimated incremental spend of random targeting | Python, EconML, XGBoost, Databricks, MLflow |
 | [Churn Ops](https://github.com/Ajay-Deshpande/churn-ops) | End-to-end churn MLOps: Delta Lake, MLflow, SHAP explainability, PSI/KS drift detection with automated retraining, daily batch scoring | Databricks, Delta Lake, MLflow, LightGBM |
 | [Scalable Time Series Forecasting](https://github.com/Ajay-Deshpande/Scalable-Time-Series-Forecasting) | Multi-model forecasting (Prophet, SARIMA, LSTM, CNN) implemented in Apache Spark | PySpark, Prophet, TensorFlow, statsmodels |
 | [LLM RAG Sandbox](https://github.com/Ajay-Deshpande/LLM-RAG-sandbox) | Full RAG pipeline: indexing, query transformation, semantic routing, re-ranking and fine-tuning | LangChain, FAISS, HuggingFace, PEFT, MLflow |
